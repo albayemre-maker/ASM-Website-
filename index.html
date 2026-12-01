@@ -112,6 +112,14 @@
   .person .body{padding:.9rem 1rem 1.1rem;flex:1;display:flex;flex-direction:column;gap:.25rem}
   .person .role{color:var(--red);font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.03em}
   .person h3{margin:0;font-size:1.02rem;line-height:1.3}
+  .person.linked{position:relative;transition:box-shadow .15s,transform .15s}
+  .person.linked:hover,.person.linked:focus-within{box-shadow:0 6px 18px rgba(0,0,0,.12);transform:translateY(-2px)}
+  .person.linked h3 a{color:inherit;text-decoration:none}
+  .person.linked h3 a::after{content:"";position:absolute;inset:0}
+  .person.linked h3 a:focus-visible{outline:none}
+  .person.linked:focus-within{outline:3px solid var(--red);outline-offset:2px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .person .go{margin-top:.5rem;color:var(--teal);font-weight:700;font-size:.88rem}
   .person dl{margin:.4rem 0 0;font-size:.88rem;display:grid;grid-template-columns:auto 1fr;gap:.15rem .5rem;text-align:left}
   .person dt{color:var(--muted)}
   .person dd{margin:0}
@@ -327,22 +335,22 @@
     <div class="wrap">
       <div class="sec-title"><h2>Kadromuz</h2><p>Aile hekimlerimiz ve aile sağlığı çalışanlarımız</p></div>
       <div class="staff">
-        <article class="person"><div class="ph" aria-hidden="true"><span>SK</span></div><div class="body">
-          <span class="role">61 No'lu Birim Aile Hekimi</span><h3>Dr. Sağnak Alişan Karaarslan</h3>
+        <article class="person linked"><div class="ph" aria-hidden="true"><span>SK</span></div><div class="body">
+          <span class="role">61 No'lu Birim Aile Hekimi</span><h3><a href="dosyalar/mesai-cizelgesi-34.28.061.pdf" target="_blank" rel="noopener">Dr. Sağnak Alişan Karaarslan<span class="sr-only"> – haftalık mesai çizelgesi (PDF, yeni sekmede açılır)</span></a></h3>
           <dl><dt>Birim kodu</dt><dd>34.28.061</dd><dt>ASÇ</dt><dd>Ayşe Aydın</dd></dl>
-          <p class="kds">Kurum dışı hizmet: Pazartesi öğleden sonra</p></div></article>
-        <article class="person"><div class="ph" aria-hidden="true"><span>BK</span></div><div class="body">
-          <span class="role">62 No'lu Birim Aile Hekimi</span><h3>Uzm. Dr. Beyza Kanyılmaz</h3>
+          <p class="kds">Kurum dışı hizmet: Pazartesi öğleden sonra</p><p class="go" aria-hidden="true">Çalışma saatleri →</p></div></article>
+        <article class="person linked"><div class="ph" aria-hidden="true"><span>BK</span></div><div class="body">
+          <span class="role">62 No'lu Birim Aile Hekimi</span><h3><a href="dosyalar/mesai-cizelgesi-34.28.062.pdf" target="_blank" rel="noopener">Uzm. Dr. Beyza Kanyılmaz<span class="sr-only"> – haftalık mesai çizelgesi (PDF, yeni sekmede açılır)</span></a></h3>
           <dl><dt>Birim kodu</dt><dd>34.28.062</dd><dt>ASÇ</dt><dd>Meltem Sargın</dd></dl>
-          <p class="kds">Kurum dışı hizmet: Perşembe 15.00'ten sonra</p></div></article>
-        <article class="person"><div class="ph" aria-hidden="true"><span>EA</span></div><div class="body">
-          <span class="role">172 No'lu Birim Aile Hekimi</span><h3>Uzm. Dr. Emre Albayrak</h3>
+          <p class="kds">Kurum dışı hizmet: Perşembe 15.00'ten sonra</p><p class="go" aria-hidden="true">Çalışma saatleri →</p></div></article>
+        <article class="person linked"><div class="ph" aria-hidden="true"><span>EA</span></div><div class="body">
+          <span class="role">172 No'lu Birim Aile Hekimi</span><h3><a href="dosyalar/mesai-cizelgesi-34.28.172.pdf" target="_blank" rel="noopener">Uzm. Dr. Emre Albayrak<span class="sr-only"> – haftalık mesai çizelgesi (PDF, yeni sekmede açılır)</span></a></h3>
           <dl><dt>Birim kodu</dt><dd>34.28.172</dd><dt>ASÇ</dt><dd>İlknur Çengel</dd></dl>
-          <p class="kds">Kurum dışı hizmet: Çarşamba öğleden sonra</p></div></article>
-        <article class="person"><div class="ph" aria-hidden="true"><span>ES</span></div><div class="body">
-          <span class="role">266 No'lu Birim Aile Hekimi</span><h3>Dr. Erhan Selamet</h3>
+          <p class="kds">Kurum dışı hizmet: Çarşamba öğleden sonra</p><p class="go" aria-hidden="true">Çalışma saatleri →</p></div></article>
+        <article class="person linked"><div class="ph" aria-hidden="true"><span>ES</span></div><div class="body">
+          <span class="role">266 No'lu Birim Aile Hekimi</span><h3><a href="dosyalar/mesai-cizelgesi-34.28.266.pdf" target="_blank" rel="noopener">Dr. Erhan Selamet<span class="sr-only"> – haftalık mesai çizelgesi (PDF, yeni sekmede açılır)</span></a></h3>
           <dl><dt>Birim kodu</dt><dd>34.28.266</dd><dt>ASÇ</dt><dd><span class="muted">Henüz atanmadı</span></dd></dl>
-          <p class="kds">Kurum dışı hizmet: Salı 15.00'ten sonra</p></div></article></div>
+          <p class="kds">Kurum dışı hizmet: Salı 15.00'ten sonra</p><p class="go" aria-hidden="true">Çalışma saatleri →</p></div></article></div>
       <div class="center"><a class="more" href="#kadromuz">Tüm kadromuz →</a></div>
     </div>
   </div>
